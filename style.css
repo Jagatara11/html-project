@@ -97,6 +97,7 @@ header, .container, .right-links, .logo, {
 .signup-btn:hover {
   background-color: #0074D9;
   color: white;
+
 }
 
 .hero-right img {
@@ -111,6 +112,19 @@ body {
   padding: 0; /* 👈 quita el espacio blanco */
   box-sizing: border-box;
   font-family: "Roboto", sans-serif;
+}
+
+footer {
+  background-color: #001f3f;
+  color: white;
+  text-align: right;
+
+}
+
+.motivation { 
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 
