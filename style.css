@@ -1,34 +1,117 @@
 .container {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    padding: 20px;
-    border: 15px;
-    margin: 10px;
-    font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* centra verticalmente */
+  flex-wrap: nowrap; /* 👈 evita que se vayan a otra línea */
+  padding: 10px 40px; /* menos alto, sigue con espacio interno */
+  box-sizing: border-box;
+  background-color: #001f3f;
+  color: white;
+  margin: 0;
+  border: none;
+  height: 70px; /* 👈 da una altura fija para el header */
 }
 
 .right-links{
     display: flex;
     flex-direction: row;
     align-items: flex-start;
+    margin-right: 50px;
     
-    gap: 20px;
+    gap: 30px;
 
 }
 
 
-header, .container, .right-links, .logo {
+header, .container, .right-links, .logo, {
   font-family: "Roboto", sans-serif;
   background-color: #001f3f;
+  color: white; 
+}
+
+.info {
+  text-align: center;        
+  margin: 30px 0;             /* menos espacio arriba y abajo */
+  font-family: "Roboto", sans-serif;
+  color: #001f3f;   
+
+}
+
+
+.images {
+  display: flex;
+  justify-content: space-around; /* espacio uniforme entre las imágenes */
+  align-items: center;
+  flex-wrap: wrap;              /* para pantallas pequeñas */
+  margin: 40px 0;               /* separación arriba y abajo */
+  gap: 20px;                     /* espacio extra entre imágenes */
+}
+
+.images div {
+  flex: 0 1 220px;              /* ancho máximo 220px por imagen, se ajusta si hace falta */
+  text-align: center;           /* centra el texto debajo de cada imagen */
+}
+
+.images img {
+  width: 100%;                  /* ocupa todo el ancho del contenedor del div */
+  height: auto;                 
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #001f3f;
+  color: white;
+  padding: 60px 40px;
+  flex-wrap: wrap;
+}
+
+.hero-left {
+  max-width: 500px;
+}
+
+.hero-left h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero-left p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.signup-btn {
+  background-color: white;
+  color: #001f3f;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background-color: #0074D9;
   color: white;
 }
 
+.hero-right img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  margin-right: 150px;
+}
 
-
-
-
+body {
+  margin: 0;
+  padding: 0; /* 👈 quita el espacio blanco */
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
 
 
 
